@@ -1,0 +1,65 @@
+# Flutter/Dart関連
+.metadata
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# ログファイル
+*.log
+flutter_log.txt
+flutter_*.log
+
+# ビルド成果物
+build/
+**/build/
+
+# IDE関連
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Android関連
+local.properties
+gradlew
+gradlew.bat
+gradle-wrapper.jar
+*.jks
+*.keystore
+
+# iOS/macOS関連
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/ios/Podfile.lock
+**/macos/Pods/
+**/macos/Podfile.lock
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+*.swiftpm
+
+# macOS関連
+.DS_Store
+*.swp
+*.swo
+*~
+
+# 生成されたファイル
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+GeneratedPluginRegistrant.*
+generated_plugin_registrant.*
+
+# その他
+*.class
+*.pyc
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
